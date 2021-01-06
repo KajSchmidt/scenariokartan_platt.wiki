@@ -1,0 +1,52 @@
+## Tom JSON med alla möjliga inställningar
+    {
+        "name":"",
+        "description": "",
+        "lat":,
+        "lng":,
+        "zoom":,
+        "locations":[
+            {
+                "name":"",
+                "lat":,
+                "lng":,
+                "description":"",
+                "image": "",
+                "style":"",
+                "actions":[
+                    {
+                        "name":"",
+                        "href":"",
+                        "style":"",
+                        "target":""
+                    }
+
+                ]
+            }
+        ]
+    }
+
+## area
+
+* **name** _(Text, Obligatorisk)_ Anger namnet på området, syns i sidans <title>.
+* **description** _(Text, Valfri)_ Beskrivning av området, används för tillfället inte.
+* **lat** _(Nummer, Obligatorisk)_ Latitud för kartans centerpunkt.
+* **lng** _(Nummer, Obligatorisk)_ Longitud för kartans centerpunkt.
+* **zoom** _(Nummer, Valfri)_ Kartans zoomningsnivå. Standardvärde: 15
+* **locations** _(Array, Obligatorisk)_ Alla platser som ska placeras ut på kartan.
+
+### area.locations 
+
+* **name** _(Text, Obligatorisk)_ Anger namnet på platser, syns i informationsfönster, fotmenyn och på kartmarkeringen.
+* **description** _(Text, Obligatorisk)_ Beskrivning av platsen, syns i informationsfönstret. Kan vara i form av text eller Markdown som stöds av [Showdown Markdown](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax)
+* **lat** _(Nummer, Obligatorisk)_ Latitud för kartans centerpunkt.
+* **lng** _(Nummer, Obligatorisk)_ Longitud för kartans centerpunkt.
+* **image** _(Text: URL | color | trianglify, Valfri)_ Kopplar en bild till platsen, syns i informationsfönstret och fotmenyn. Ange som URL till en bild. Alternativ 1: Skriv in "trianglify" för att generera en unik geometrisk bild från platsens namn. Alternativ: Skriv in "color" för att istället för en bild generera en unik färg utifrån av platsens namn.
+* **style** _(Text, Valfri)_ Ange alternativa stilklasser för platsen, använd [Bootstraps färgklasser](https://getbootstrap.com/docs/5.0/utilities/colors/), påverkar informationsruta och fotmenyn. Standardvärde: bg-light text-dark
+* **actions** _(Array, Valfri)_ Knappar som läggs till längst ner på informationsrutan.
+
+#### area.locations.actions
+
+* **name** _(Text, Obligatorisk)_ Text som syns på knappen.
+* **href** _(Text: URL, Obligatorisk)_ Sida som öppnas när knappen trycks.
+* **target** _(Text, Valfri)_ Ange om sidan ska öppnas i samma eller nytt fönster, använd [HTML A target.](https://www.w3schools.com/tags/att_a_target.asp) Standardvärde: _self
