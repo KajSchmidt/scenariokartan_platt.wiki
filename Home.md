@@ -1,1 +1,4 @@
-Welcome to the scenariokartan_platt wiki!
+# JSON
+* [[settings.json]]
+* [[area.json]]
+
