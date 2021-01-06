@@ -1,4 +1,4 @@
-## Tom JSON med alla möjliga inställningar
+## Tom JSON med alla inställningar
     {
         "name":"",
         "description": "",
@@ -26,6 +26,8 @@
         ]
     }
 
+***
+
 ## area
 
 * **name** _(Text, Obligatorisk)_ Anger namnet på området, syns i sidans <title>.
@@ -51,3 +53,51 @@
 * **href** _(Text: URL, Obligatorisk)_ Sida som öppnas när knappen trycks.
 * **target** _(Text, Valfri)_ Ange om sidan ska öppnas i samma eller nytt fönster, använd [HTML A target.](https://www.w3schools.com/tags/att_a_target.asp) Standardvärde: _self
 * **style** _(Text, Valfri)_ Ange alternativa stilklasser för knappen, använd [Bootstraps knappklasser](https://getbootstrap.com/docs/5.0/components/buttons/), påverkar informationsruta och fotmenyn. Standardvärde: btn-primary
+
+***
+
+## Tom JSON med minimala inställningar
+    {
+        "name":"",
+        "lat":,
+        "lng":,
+        "locations":[
+            {
+                "name":"",
+                "lat":,
+                "lng":,
+                "description":"",
+                "actions":[
+                    {
+                        "name":"",
+                        "href":"",
+                    }
+
+                ]
+            }
+        ]
+    }
+
+***
+
+## JSON med minimala inställningar och exmepel
+    {
+        "name":"Umeås Butiker",
+        "lat":63.8256952,
+        "lng":20.2631702,
+        "locations":[
+            {
+                "name":"MVG Galleria",
+                "lat":63.8250952,
+                "lng":20.2631702,
+                "description":"1. Ladda ner instruktionerna. \n 2. Prata tillsammans. \n 3. Maila in era svar.",
+                "actions":[
+                    {
+                        "name":"Ladda ner instruktionerna",
+                        "href":"https://binaries.templates.cdn.office.net/support/templates/sv-se/tf16412131_win32.dotx",
+                    }
+
+                ]
+            }
+        ]
+    }
