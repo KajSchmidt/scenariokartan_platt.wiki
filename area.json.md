@@ -50,3 +50,4 @@
 * **name** _(Text, Obligatorisk)_ Text som syns på knappen.
 * **href** _(Text: URL, Obligatorisk)_ Sida som öppnas när knappen trycks.
 * **target** _(Text, Valfri)_ Ange om sidan ska öppnas i samma eller nytt fönster, använd [HTML A target.](https://www.w3schools.com/tags/att_a_target.asp) Standardvärde: _self
+* **style** _(Text, Valfri)_ Ange alternativa stilklasser för knappen, använd [Bootstraps knappklasser](https://getbootstrap.com/docs/5.0/components/buttons/), påverkar informationsruta och fotmenyn. Standardvärde: btn-primary
