@@ -80,7 +80,7 @@
 
 ***
 
-## JSON med minimala inställningar och exmepel
+## JSON med minimala inställningar och exempel
     {
         "name":"Umeås Butiker",
         "lat":63.8256952,
