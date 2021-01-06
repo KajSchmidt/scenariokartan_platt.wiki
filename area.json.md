@@ -70,7 +70,7 @@
                 "actions":[
                     {
                         "name":"",
-                        "href":"",
+                        "href":""
                     }
 
                 ]
@@ -94,7 +94,7 @@
                 "actions":[
                     {
                         "name":"Ladda ner instruktionerna",
-                        "href":"https://binaries.templates.cdn.office.net/support/templates/sv-se/tf16412131_win32.dotx",
+                        "href":"https://binaries.templates.cdn.office.net/support/templates/sv-se/tf16412131_win32.dotx"
                     }
 
                 ]
