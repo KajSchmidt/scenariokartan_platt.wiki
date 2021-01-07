@@ -39,7 +39,7 @@
 
 ### area.locations 
 
-* **name** _(Text, Obligatorisk)_ Anger namnet på platser, syns i informationsfönster, fotmenyn och på kartmarkeringen.
+* **name** _(Text, Obligatorisk, Unik)_ Anger namnet på platser, syns i informationsfönster, fotmenyn och på kartmarkeringen. Viktigt att varje plats har ett unikt namn då det används för att generera informationsrutor och länkar.
 * **description** _(Text, Obligatorisk)_ Beskrivning av platsen, syns i informationsfönstret. Kan vara i form av text eller Markdown som stöds av [Showdown Markdown](https://github.com/showdownjs/showdown/wiki/Showdown's-Markdown-syntax)
 * **lat** _(Nummer, Obligatorisk)_ Latitud för kartans centerpunkt.
 * **lng** _(Nummer, Obligatorisk)_ Longitud för kartans centerpunkt.
